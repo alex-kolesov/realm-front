@@ -1,0 +1,9 @@
+.preview {
+  padding: 24px;
+}
+
+.preview-empty {
+  padding: 24px;
+  color: #888;
+  font-style: italic;
+}

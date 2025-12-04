@@ -1,0 +1,11 @@
+.pathbar {
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.path-input {
+  flex: 1;
+  padding: 6px;
+}

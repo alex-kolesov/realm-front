@@ -1,0 +1,8 @@
+.markdown-editor {
+  flex: 1;
+  border: none;
+  padding: 12px;
+  font-family: monospace;
+  font-size: 14px;
+  resize: none;
+}
